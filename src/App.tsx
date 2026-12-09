@@ -1,4 +1,5 @@
 import { useState, useCallback, useMemo } from 'react'
+import PeachQuote from './components/PeachQuote'
 import {
   useAccount,
   useReadContract,
@@ -391,6 +392,8 @@ export default function App() {
             </p>
           </div>
         )}
+        {/* Peach EURC → USDC quote */}
+        <PeachQuote />
 
         {/* Form card */}
         <div
