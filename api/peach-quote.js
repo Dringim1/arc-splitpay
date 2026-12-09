@@ -68,7 +68,7 @@ export default async function handler(req, res) {
       tokenOut: USDC,
       amountIn: Number(quote.amount_in),
       amountOut: Number(quote.amount_out),
-      deviationRatio: quote.deviation_ratio,
+      deviationRatio: Number(quote.deviation_ratio),
       quoteTimestamp: quote.quote_ts,
       providers: [...new Set(
         quote.paths
